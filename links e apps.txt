@@ -1,0 +1,11 @@
+Links e aplicativos utilizados para a criação do podcast:
+
+https://claude.ai/ : a IA principal utilizada para a geração de textos. Faço uso da versão paga,
+considero-a excelente para a criação de textos humanizados.
+
+https://leonardo.ai/ : A IA utilizada para a geração de imagem. Nada contra o Midjourney, claramente,
+mas uso o Leonardo.ai há tanto tempo que me acostumei já. Tem resultados incríveis.
+
+https://elevenlabs.io/ : a IA utilizada para a geração da voz.
+
+Capcut : o aplicativo utilizado para edição de som e escolha da música.
